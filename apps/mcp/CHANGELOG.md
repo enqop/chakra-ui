@@ -4,6 +4,11 @@
 
 - New `search_docs` tool to search Chakra UI documentation using fuzzy search
 
+### Fixed
+
+- Update `zod` to v4 to resolve GHSA-mrhx-c7xc-m3w5, and require MCP SDK v1.23.0
+  or later, the first version that supports it
+
 ## [2.1.1] - 2025-11-03
 
 ### Fixed
